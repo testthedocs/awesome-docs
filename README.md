@@ -113,6 +113,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [Mark Text](https://github.com/marktext/marktext)
 - [Markdown Pro](https://plugins.jetbrains.com/plugin/33400-markdown-pro) - Paid plugin for JetBrains IDEs that extends the bundled Markdown editor with MDX previews, table editing and documentation checks.
 - [Notula](https://notula.org) - Desktop WYSIWYG editor for the Markdown in a git repository, with comment threads committed beside the documents.
+- [specgit](https://specgit.com) - Live collaborative visual editor for Markdown documents, Obsidian Canvas boards, and Obsidian vaults stored in GitHub, mapping saves, comments, and publishes to commits, pull request review threads, and merges.
 - [Swimm](https://swimm.io/)
 - [Text to Confluence](https://www.texttoconfluence.com/) - Browser-based editor for preparing Markdown and plain text for Confluence.
 - [TypeFire Markdown Editor](https://typefire.ai/markdown-editor-online) - Browser-based Markdown editor and viewer that formats as you type and exports to Markdown, HTML and PDF.
