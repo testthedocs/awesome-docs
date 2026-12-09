@@ -410,6 +410,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [Mermaid Online](https://mermaidonline.org/) - Browser-based Mermaid diagram converter for previewing diagrams and exporting PNG, SVG, JPG, WebP, and PDF assets for docs, READMEs, blogs, and slides.
 - [Markdoc](https://markdoc.io/)
 - [markdown-doctest](https://github.com/Widdershin/markdown-doctest)
+- [Markdown Table Generator](https://timetotime.net/markdown-table-generator/) - Browser-based table builder that imports CSV, Excel or existing Markdown tables, sets column alignment and outputs GitHub-flavored Markdown.
 - [MD Convert: Paste to Markdown](https://mdconvert.net/paste-to-markdown) - Converts rich text copied from web pages into Markdown, retaining lists, links, and simple tables.
 - [Merge Docs Pro](https://www.mergedocs.pro)
 - [Penpot](https://penpot.app/)
