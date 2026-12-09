@@ -160,6 +160,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 
 ## Knowledge Base
 
+- [AFFiNE](https://affine.pro) - Open-source knowledge base for documents, whiteboards, and databases.
 - [Carbon Forge](https://carbonforge.dev/) - Hosted record where pages, files and code live together and land in one changeset, so a code change and the page that documents it are written together or not at all; people and agents edit it through the same tools, including over MCP.
 - [Codexum](https://codexum.ai/) - Hosted team wiki with live co-editing, comments, version history and meaning-based search; selected spaces can be published as a public docs site or help center, and AI tools can read and edit it over MCP.
 - [Document360](https://document360.com/)
