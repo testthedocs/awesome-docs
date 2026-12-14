@@ -231,6 +231,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [Systematic approach to technical documentation authoring](https://diataxis.fr/)
 - [Technical Writing: A Comprehensive Guide](https://www.adoc-studio.app/blog/technical-writing-guide)
 - [Technical Documentation in Software Development](https://www.altexsoft.com/blog/business/technical-documentation-in-software-development-types-best-practices-and-tools/)
+- [Technical Documentation Template](https://codexum.ai/technical-documentation-template/) - Free Markdown template for documenting a system or service: overview, architecture, setup, configuration, interfaces, deploy, troubleshooting, decisions and changelog.
 - [Technical Documentation Tool and Web Guide](https://www.indoition.com/tools-websites-technical-documentation.htm)
 - [Trigpoint: Diátaxis](https://trigpoint.pub/collections/pkm/diataxis-procida) - Four types of documentation: tutorial, how-to, reference and explanation, separated by reader needs.
 - [User Guide Template](https://clickhelp.com/clickhelp-technical-writing-blog/user-guide-template/)
