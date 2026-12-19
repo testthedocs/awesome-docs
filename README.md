@@ -191,6 +191,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [brok](https://github.com/smallhadroncollider/brok)
 - [Capitalize My Title](https://capitalizemytitle.com/)
 - [case-police](https://github.com/antfu/case-police)
+- [Codebase Onboarding QA MCP](https://github.com/qordjr2037-ctrl/codebase-onboarding-qa-mcp) - Open-source offline MCP server and browser tool for doc-drift PR checklists, architecture Q&A cards, and CODEOWNERS routing.
 - [Corpus Keeper](https://github.com/forgedculture/corpus-keeper) - Free Python CLI that checks Markdown folders for broken relative links, index drift, and stale markers while scaffolding document governance files.
 - [Doc Detective](https://github.com/doc-detective/doc-detective)
 - [docproof](https://github.com/melbinjp/docproof) - Checks whether what documentation claims is still true of the repository: file paths, CLI flags, versions, and documented imports, each resolved against the code and its git history.
