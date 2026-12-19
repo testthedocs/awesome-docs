@@ -184,6 +184,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 ## Quality Assurance
 
 - [ai-slop-linter](https://github.com/Bubblegunn/ai-slop-linter) - Flags AI-sounding phrases and em dashes in Markdown docs, commit messages and pull request descriptions, with a reason for each; runs in CI and calls no model.
+- [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/v3.0.4/skills/broken-links/SKILL.md) - Free, MIT-licensed Claude Code plugin that reports broken links and their source locations in local Markdown and HTML documentation or on a live page.
 - [Alex](https://github.com/get-alex/alex)
 - [brok](https://github.com/smallhadroncollider/brok)
 - [Capitalize My Title](https://capitalizemytitle.com/)
