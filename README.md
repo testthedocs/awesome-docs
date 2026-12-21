@@ -290,6 +290,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [Dokz](https://dokz.vercel.app/)
 - [eziwiki](https://eziwiki.vercel.app/) - Markdown wiki and documentation site generator built on Next.js, with wikilinks, backlinks, and a graph view.
 - [Fumadocs](https://fumadocs.vercel.app/)
+- [Furatena](https://furatena.dev/) - Builds searchable documentation with Markdown downloads and section links for readers and coding assistants.
 - [Gridsome](https://gridsome.org)
 - [Log4brains](https://github.com/thomvaill/log4brains)
 - [mdBook](https://github.com/rust-lang/mdBook)
