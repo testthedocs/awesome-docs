@@ -428,6 +428,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [Playwright](https://github.com/microsoft/playwright)
 - [Pocket Marketing List](https://github.com/rubymorillo/pocket-marketing-tech-list)
 - [readme.so](https://readme.so/)
+- [Reasoning Formats](https://github.com/reasoning-formats/reasoning-formats) - Vendor-neutral YAML/JSON formats, defined by JSON Schema, for decision records with explicit reasoning (DRF) and the organizational context they reference (CRF).
 - [rstcheck](https://github.com/myint/rstcheck)
 - [rundoc](https://gitlab.com/nul.one/rundoc)
 - [Shepherd](https://github.com/shipshapecode/shepherd)
