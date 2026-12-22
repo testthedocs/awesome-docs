@@ -254,6 +254,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [Codio](https://present.readthedocs.io/en/latest/codio.html)
 - [Editly](https://github.com/mifi/editly)
 - [Kap](https://github.com/wulkano/kap) (macOS)
+- [Marly Studio](https://marly.studio/) - Browser tool that turns recorded demos and screen captures into short captioned vertical clips for documentation and product walkthroughs.
 - [Peek](https://github.com/phw/peek)
 - [Screenity](https://github.com/alyssaxuu/screenity)
 - [Shotnix](https://shotnix.com/) (macOS)
