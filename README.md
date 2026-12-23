@@ -433,6 +433,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [Pocket Marketing List](https://github.com/rubymorillo/pocket-marketing-tech-list)
 - [readme.so](https://readme.so/)
 - [Reasoning Formats](https://github.com/reasoning-formats/reasoning-formats) - Vendor-neutral YAML/JSON formats, defined by JSON Schema, for decision records with explicit reasoning (DRF) and the organizational context they reference (CRF).
+- [repository-standards](https://github.com/repository-standards/core) - Framework for keeping specs, decision records and project knowledge next to the code, with checks that flag code changes that leave the spec behind.
 - [rstcheck](https://github.com/myint/rstcheck)
 - [rundoc](https://gitlab.com/nul.one/rundoc)
 - [Shepherd](https://github.com/shipshapecode/shepherd)
