@@ -203,6 +203,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [lychee](https://github.com/lycheeverse/lychee)
 - [mdoctest](https://github.com/ingrid-owusu/mdoctest) - Runs the code blocks and console sessions in Markdown docs and checks their output still matches, with `--fix` to update them; language-agnostic and dependency-free.
 - [plumbline](https://github.com/RootX22/plumbline) - Checks that a README is true: every command, path, make target, package script, module and environment variable it asserts is extracted and verified, with exit codes for CI. A local model may read the prose to find claims but never decides whether one holds.
+- [PDF Redaction Leak Checker & OOXML Fidelity Suite](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) - MIT-licensed CLI and zero-upload browser checker that verifies whether redacted PDFs still expose underlying text streams, XMP metadata, or incremental revision history, backed by 25 deterministic PDF/OOXML fixtures.
 - [Readable](https://www.webfx.com/tools/read-able/)
 - [Refine](https://refine.sh) - Mac app for grammar checks, autocomplete, and rewrites across your apps, using a local model, with plugins for Neovim and Sublime Text.
 - [Rules example](https://github.com/cisco-open/inclusive-language/blob/main/cisco-rules.yaml)
