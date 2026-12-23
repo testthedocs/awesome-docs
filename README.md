@@ -283,6 +283,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [docmd](https://docmd.io/)
 - [Document Node](https://documentnode.io/)
 - [Docus](https://docus.dev/)
+- [Mintlify](https://www.mintlify.com/) - Documentation platform with MDX, search, and AI-assisted writing.
 - [Docusaurus](https://docusaurus.io/)
 - [DocFX](https://dotnet.github.io/docfx/)
 - [Docsify](https://docsify.js.org/)
