@@ -146,6 +146,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [TOC Generator](https://github.com/technote-space/toc-generator)
 - [TODO to Issue Action](https://github.com/alstr/todo-to-issue-action)
 - [Vale](https://github.com/errata-ai/vale-action)
+- [verify-citations-action](https://github.com/lewis-hue/verify-citations-action) - Zero-dependency GitHub Action that verifies academic DOIs in Markdown, BibTeX, LaTeX, and Quarto documentation against Crossref and OpenAlex and flags fabricated or retracted citations.
 
 ## Hosting
 
