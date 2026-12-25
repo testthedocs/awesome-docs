@@ -396,6 +396,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 ## Tool Collection
 
 - [adr-tools](https://github.com/npryce/adr-tools)
+- [Archify](https://archify.si) - Open-source (Apache-2.0) interactive and editable architecture diagram skill and local codebase analyzer for AI coding agents, outputting standalone HTML diagrams and PR walkthroughs.
 - [AutomaDocs](https://automadocs.com) - AI documentation platform for GitHub repos. Tree-sitter AST chunking, Claude generation, hybrid retrieval (BM25 + Pinecone vector). Webhook-driven selective regeneration on every push so docs stay in sync with code.
 - [Awesome Design Tools](https://github.com/goabstract/Awesome-Design-Tools)
 - [Bluehawk](https://mongodb-university.github.io/Bluehawk/)
