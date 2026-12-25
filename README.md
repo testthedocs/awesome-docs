@@ -67,7 +67,6 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [Bruno](https://www.usebruno.com/)
 - [Bump.sh](https://bump.sh/)
 - [Cortex](https://github.com/cortex-docs/cortex) - Generates interactive or static API documentation, typed SDKs, and MCP servers from several API specification formats.
-- [DocsAlot](https://docsalot.dev) - API documentation platform with OpenAPI support, interactive API playgrounds, and SDK examples.
 - [Document360 API Documentation](https://document360.com/solutions/api-documentation/)
 - [Hoppscotch](https://github.com/hoppscotch/hoppscotch)
 - [json-schema-sensitivity-checker](https://github.com/cbetta/json-schema-sensitivity-checker)
@@ -164,7 +163,6 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 
 - [Carbon Forge](https://carbonforge.dev/) - Hosted record where pages, files and code live together and land in one changeset, so a code change and the page that documents it are written together or not at all; people and agents edit it through the same tools, including over MCP.
 - [Codexum](https://codexum.ai/) - Hosted team wiki with live co-editing, comments, version history and meaning-based search; selected spaces can be published as a public docs site or help center, and AI tools can read and edit it over MCP.
-- [DocsAlot](https://docsalot.dev) - AI-native knowledge base platform with semantic search, AI assistants, and hosted MCP integration.
 - [Document360](https://document360.com/)
 - [Falconer](https://falconer.com/mcp)
 - [Folio Wiki](https://github.com/evergreen-it-dev/folio) - Open-source, self-hosted team wiki that stores every page as a Markdown file in a Git repository, with a built-in MCP server.
