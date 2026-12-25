@@ -129,6 +129,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 ## GitHub Actions
 
 - [Alex Action](https://github.com/theashraf/alex-action)
+- [codex-oss-kit](https://github.com/zuythu3-sudo/codex-oss-kit) - Checks scripts and paths in Markdown examples after directory changes without running the commands.
 - [constitution-lint-action](https://github.com/joeyycli/constitution-lint-action) Lints a CLAUDE.md-style AI agent constitution file for structural completeness (mission statement, hard rules, escalation procedures, spending limits).
 - [docproof](https://github.com/marketplace/actions/docproof-documentation-check) - Fails a build when documentation contradicts the repository, and reports what share of the documentation it read.
 - [DocPulse](https://github.com/YoniRaviv/DocPulse)
