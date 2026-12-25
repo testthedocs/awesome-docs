@@ -151,6 +151,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 
 - [BrewPage](https://brewpage.app/) - Free hosting that publishes a Markdown page, an HTML file or a built docs folder to an HTTPS URL from the browser, a REST call or an MCP server, with an expiry you set.
 - [deed.page](https://deed.page/) - Static hosting that publishes a built docs folder or HTML page to an HTTPS URL with one HTTP PUT or a remote MCP server, with a free plan.
+- [DocsAlot](https://docsalot.dev) - Hosted docs-as-code platform with custom domains, GitHub integration, and hosted MCP servers.
 - [Doctave](https://www.doctave.com/)
 - [Ferndesk](https://ferndesk.com/)
 - [GitBook](https://www.gitbook.com/)
