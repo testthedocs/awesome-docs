@@ -111,6 +111,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [HackMD](https://hackmd.io/)
 - [Lapce](https://github.com/lapce/lapce)
 - [Mark Text](https://github.com/marktext/marktext)
+- [Markdific](https://markdific.com) - Desktop Markdown viewer and editor for Mac, Windows and Linux with visual editing, split view, and PDF, Word and HTML export. Reading is free, editing is a one-time purchase.
 - [Markdown Pro](https://plugins.jetbrains.com/plugin/33400-markdown-pro) - Paid plugin for JetBrains IDEs that extends the bundled Markdown editor with MDX previews, table editing and documentation checks.
 - [Notula](https://notula.org) - Desktop WYSIWYG editor for the Markdown in a git repository, with comment threads committed beside the documents.
 - [specgit](https://specgit.com) - Live collaborative visual editor for Markdown documents, Obsidian Canvas boards, and Obsidian vaults stored in GitHub, mapping saves, comments, and publishes to commits, pull request review threads, and merges.
