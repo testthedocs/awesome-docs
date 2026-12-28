@@ -207,6 +207,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [Refine](https://refine.sh) - Mac app for grammar checks, autocomplete, and rewrites across your apps, using a local model, with plugins for Neovim and Sublime Text.
 - [Rules example](https://github.com/cisco-open/inclusive-language/blob/main/cisco-rules.yaml)
 - [seiso](https://github.com/scarletkc/seiso) - Markdown convention and linter for project docs written by AI and read by humans and agents. Checks document kinds, local links, facts restated across pages, values that go stale such as versions, and conversation remnants left in the page.
+- [skillmd-lint](https://github.com/Mine-FNL/skillmd-lint) - Offline linter for SKILL.md agent-skill files, applying 34 rules to frontmatter, trigger phrases and spec compliance and validating frontmatter against a JSON Schema; it exits non-zero on errors so it runs in CI and as a pre-commit hook.
 - [Swimm](https://swimm.io/)
 - [Vale](https://vale.sh/)
 - [Woke](https://getwoke.tech/)
