@@ -410,6 +410,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [Code Hike](https://codehike.org/)
 - [CodeAlmanac](https://github.com/AlmanacCode/codealmanac) - Self-updating repository wiki for AI coding agents that tracks project conversations and context locally in the repo.
 - [CSS+JS Code snippets for enhancing online documentation](https://www.indoition.com/en/products/code-snippets-for-online-documentation.htm)
+- [DESIGN:OS Code2Flow](https://github.com/jangtrinh/design-os-code2flow) - Free, local command-line tool that maps screens and navigation in a web codebase and reports broken links and dead ends.
 - [docToolchain](https://github.com/doctoolchain/doctoolchain)
 - [DraftView](https://www.draftview.app/try) - A visual review layer for docs-as-code projects. Let contributors edit rendered documentation through a GitHub-native workflow and sync changes back as pull requests.
 - [D2 Declarative Diagramming](https://d2lang.com/)
