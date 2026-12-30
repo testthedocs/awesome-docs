@@ -246,6 +246,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [Trigpoint: Diátaxis](https://trigpoint.pub/collections/pkm/diataxis-procida) - Four types of documentation: tutorial, how-to, reference and explanation, separated by reader needs.
 - [User Guide Template](https://clickhelp.com/clickhelp-technical-writing-blog/user-guide-template/)
 - [What nobody tells you about documentation](https://www.divio.com/blog/documentation/)
+- [What technical writers actually do at startups](https://depot.dev/blog/what-technical-writers-do-at-startups) - How a first technical writer sets scope, works with each team and gets engineers contributing to docs.
 - [Where to start with analytics for documentation](https://thisisimportant.net/posts/documentation-site-analytics-start/)
 - [Why does inclusive language matter](https://writer.com/inclusion-glossary/)
 - [Write good examples by starting with real code](https://jvns.ca/blog/2021/07/08/writing-great-examples/)
