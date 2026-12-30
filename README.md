@@ -440,6 +440,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [repository-standards](https://github.com/repository-standards/core) - Framework for keeping specs, decision records and project knowledge next to the code, with checks that flag code changes that leave the spec behind.
 - [rstcheck](https://github.com/myint/rstcheck)
 - [rundoc](https://gitlab.com/nul.one/rundoc)
+- [Scanopy](https://github.com/scanopy/scanopy) - Draws network diagrams from scheduled network scans, and shares them by link, live embed, or export to image, document, wiki and diagram files.
 - [Shepherd](https://github.com/shipshapecode/shepherd)
 - [Squoosh](https://squoosh.app/)
 - [Sync-o](https://sync-o.io) - AI documentation automation for Atlassian. Auto-updates Confluence pages with surgical section-level diffs when Jira tickets transition to Done. EU-resident, GDPR-compliant.
