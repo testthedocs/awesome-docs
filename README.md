@@ -466,6 +466,7 @@ Thanks to all [contributors](https://github.com/testthedocs/awesome-docs/graphs/
 - [Glim](https://github.com/NeoPanic/Glim) - Mac Markdown viewer with Mermaid diagrams, LaTeX formulas and basic source editing.
 - [Glow - Render Markdown on the CLI](https://github.com/charmbracelet/glow)
 - [MacMD Viewer](https://macmdviewer.com) - Native macOS Markdown viewer with Mermaid diagram support, QuickLook extension, and syntax highlighting for 190+ languages.
+- [MD File Viewer](https://markdownfileviewer.com/) - Browser-based Markdown viewer supporting GFM tables, code highlighting, KaTeX math, Mermaid diagrams, and local PDF/Word/HTML/PNG export.
 - [mdv](https://github.com/xrfang/mdv/)
 - [Skim](https://github.com/skim-md/skim) - Browser extension that renders local and online Markdown files with live reload, KaTeX math and Mermaid diagrams.
 
